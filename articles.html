@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho&display=swap&text=0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%2B-%2F%3A.%2C%E2%86%92%E2%86%90%C2%B7%23%26%20">
 <link rel="stylesheet" href="milly.css">
+<link rel="stylesheet" href="article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "選址與交易筆記", "url": "https://milly-2026.github.io/articles.html", "inLanguage": "zh-Hant-TW", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://milly-2026.github.io/articles/industrial-zoning/", "name": "工業區、乙種工業區、丁種建築用地，差在哪？哪些行業能進駐"}, {"@type": "ListItem", "position": 2, "url": "https://milly-2026.github.io/articles/factory-checklist/", "name": "看廠房，先查這五件事：使用執照、建蔽容積、消防、承重、卸貨動線"}, {"@type": "ListItem", "position": 3, "url": "https://milly-2026.github.io/articles/taoyuan-taichung-tainan/", "name": "桃園、台中、台南找廠房，各適合什麼產業？用官方資料看產業聚落"}]}}</script>
 <title>選址與交易筆記｜林佳妍 Milly 米粒 企業選址顧問</title>
 </head>
 <body>
@@ -43,55 +45,35 @@
     <p class="eyebrow">選址與交易筆記</p>
     <h1 class="split">選址與交易<span class="gold">筆記</span></h1>
     <p class="sub">廠房選址、工業地法規、買賣與租賃，把查證過的事寫成筆記。</p>
-    <form class="searchbox" role="search" onsubmit="return false"><input type="search" placeholder="輸入地區或問題，例如：台中 乙種工業區" aria-label="搜尋文章"><button>搜尋</button></form>
+    <form class="searchbox" role="search" ><input type="search" placeholder="輸入問題，例如：乙種工業區、消防、台中" aria-label="搜尋文章"><button>搜尋</button></form>
   </div>
 </section>
 
 <section class="on-paper" data-ch="01 篩選" style="padding:0 0 clamp(72px,9vw,128px)"><div class="wrap">
   <dl class="filters">
-    <dt>區域</dt><dd><button class="chip" aria-pressed="true">全部</button><button class="chip" aria-pressed="false">桃園<sup>4</sup></button><button class="chip" aria-pressed="false">台中<sup>5</sup></button><button class="chip" aria-pressed="false">台南<sup>3</sup></button></dd>
-    <dt>物件類型</dt><dd><button class="chip" aria-pressed="true">全部</button><button class="chip" aria-pressed="false">廠房</button><button class="chip" aria-pressed="false">工業地</button><button class="chip" aria-pressed="false">廠辦</button><button class="chip" aria-pressed="false">倉儲</button></dd>
-    <dt>主題</dt><dd><button class="chip" aria-pressed="false">廠房選址</button><button class="chip" aria-pressed="false">工業地法規</button><button class="chip" aria-pressed="false">買賣攻略</button><button class="chip" aria-pressed="false">租賃攻略</button><button class="chip" aria-pressed="false">物件影片</button></dd>
+    <dt>主題</dt><dd><button class="chip" aria-pressed="true" data-topic="全部">全部<sup>3</sup></button><button class="chip" aria-pressed="false" data-topic="廠房選址">廠房選址<sup>2</sup></button><button class="chip" aria-pressed="false" data-topic="工業地法規">工業地法規<sup>1</sup></button></dd>
   </dl>
 
-  <div class="featured">
-    <a class="acard rv" href="#contact"><div class="cover"><img class="bg" src="photo-factory-dusk.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">桃園找廠房，<br>先看<em>這三區</em></span><span class="band">區位・交通・行情</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div>
-      <div class="meta"><time>2026.12.03</time><span class="tag"># 廠房選址</span><span class="tag"># 桃園</span></div>
-      <h3>桃園找廠房，從交流道、工業區與租金帶三個角度比較</h3></a>
-    <aside class="hot rv" style="--rd:.12s"><h3>熱門筆記</h3><p class="sub2">2026-11-01 — 2026-11-30</p>
-      <ol>
-        <li><a href="#contact"><span class="th"><img src="photo-land-dusk.webp" alt="" loading="lazy"><span class="rk">熱門 #1</span></span><span><b>工業地能蓋什麼？分區與容許用途</b><small>2026.11.21</small></span></a></li>
-        <li><a href="#contact"><span class="th"><img src="photo-factory-interior.webp" alt="" loading="lazy"><span class="rk">熱門 #2</span></span><span><b>租廠房，押金與修繕責任怎麼寫</b><small>2026.11.14</small></span></a></li>
-        <li><a href="#contact"><span class="th"><img src="photo-office.webp" alt="" loading="lazy"><span class="rk">熱門 #3</span></span><span><b>廠辦登記用途，買前先確認</b><small>2026.11.06</small></span></a></li>
-      </ol></aside>
+  <div class="sec-head" id="all" style="margin-top:56px"><div><p class="kicker"><b>01</b>全部筆記</p><h2 class="sec-title" style="font-size:clamp(26px,2.6vw,38px)">每篇都附官方出處</h2></div><span class="artcount" aria-live="polite">共 3 篇</span></div>
+  <div class="agrid three">
+    <a class="acard rv" data-topic="工業地法規" style="--rd:0.0s" href="articles/industrial-zoning/"><div class="cover"><img class="bg" src="photo-land-dusk.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">工業區<br><em>丁種建築用地</em>差在哪</span><span class="band">工業地法規</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time datetime="2026-12-05">2026.12.05</time><span class="tag"># 工業地法規</span><span class="tag"># 影片 52 秒</span></div><h3>工業區、乙種工業區、丁種建築用地，差在哪？哪些行業能進駐</h3><p>物件寫「工業區」不等於什麼工廠都能設。先分清楚都市計畫或非都市土地，再看分區、用地和工廠登記，行業能不能進駐就有方向了。</p></a><a class="acard rv" data-topic="廠房選址" style="--rd:0.08s" href="articles/factory-checklist/"><div class="cover"><img class="bg" src="photo-factory-interior.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">看廠房<br>先查<em>這五件事</em></span><span class="band">廠房選址</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time datetime="2026-12-05">2026.12.05</time><span class="tag"># 廠房選址</span><span class="tag"># 影片 55 秒</span></div><h3>看廠房，先查這五件事：使用執照、建蔽容積、消防、承重、卸貨動線</h3><p>現場看得到挑高和地坪，看不到的是紙上的用途與合法性。這份清單把使用執照用途、建蔽率容積率、消防、承重和卸貨動線，帶你看廠前先對一遍。</p></a><a class="acard rv" data-topic="廠房選址" style="--rd:0.16s" href="articles/taoyuan-taichung-tainan/"><div class="cover"><img class="bg" src="photo-park-bluehour.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">桃中南找廠房<br><em>各適合什麼產業</em></span><span class="band">產業聚落</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time datetime="2026-12-05">2026.12.05</time><span class="tag"># 廠房選址</span><span class="tag"># 影片 56 秒</span></div><h3>桃園、台中、台南找廠房，各適合什麼產業？用官方資料看產業聚落</h3><p>用政府統計與園區資料，看桃園（電子、汽車、化材、航空物流）、台中（機械、金屬、電子）、台南（電子零組件、金屬、食品）各自的產業聚落，先找上下游，再選城市。</p></a>
   </div>
-
-  <div class="sec-head"><div><p class="kicker"><b>02</b>更多筆記</p><h2 class="sec-title" style="font-size:clamp(26px,2.6vw,38px)">更多筆記</h2></div><a class="tlink" href="#contact">依日期排序 <i></i></a></div>
-  <div class="agrid">
-    <a class="acard rv" href="#contact"><div class="cover"><img class="bg" src="photo-land-dusk.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">台中工業地<br><em>買賣流程</em></span><span class="band">買賣攻略</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.11.28</time><span class="tag"># 買賣攻略</span></div><h3>台中工業地買賣流程與常見卡關點</h3></a>
-    <a class="acard rv" style="--rd:.08s" href="#contact"><div class="cover"><img class="bg" src="photo-factory-interior.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">台南租廠房<br>先問<em>這五件</em></span><span class="band">租賃攻略</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.11.20</time><span class="tag"># 租賃攻略</span></div><h3>台南租廠房前，先問清楚的五件事</h3></a>
-    <a class="acard rv" style="--rd:.16s" href="#contact"><div class="cover"><img class="bg" src="photo-office.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">廠辦能當<br><em>辦公室</em>嗎？</span><span class="band">廠辦</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.11.12</time><span class="tag"># 工業地法規</span></div><h3>廠辦能不能當辦公室？從使照用途看起</h3></a>
-    <a class="acard rv" href="#contact"><div class="cover"><img class="bg" src="photo-factory-dusk.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">遷廠擴廠<br><em>先賣還是先買</em></span><span class="band">買賣攻略</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.11.05</time><span class="tag"># 買賣攻略</span></div><h3>遷廠擴廠，先賣舊廠還是先買新廠？</h3></a>
-    <a class="acard rv" style="--rd:.08s" href="#contact"><div class="cover"><img class="bg" src="photo-land-dusk.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">工業地<br><em>稅費</em>怎麼估</span><span class="band">稅費</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.10.29</time><span class="tag"># 工業地法規</span></div><h3>買工業地，稅費與規費怎麼先估</h3></a>
-    <a class="acard rv" style="--rd:.16s" href="#contact"><div class="cover"><img class="bg" src="photo-factory-interior.webp" alt="" loading="lazy"><span class="brand"><i>米</i>林佳妍｜企業選址顧問</span><span class="title">廠房看屋<br><em>帶這張表</em></span><span class="band">廠房選址</span><img class="who" src="milly-cutout.webp" alt="" loading="lazy"></div><div class="meta"><time>2026.10.22</time><span class="tag"># 廠房選址</span></div><h3>看廠房現場，樓高、載重、電力怎麼量</h3></a>
-  </div>
+  <p class="empty">找不到符合的筆記，換個關鍵字試試，或直接用 LINE 問我。</p>
 </div></section>
 
 <section class="scene dark shorts" id="shorts" data-ch="02 短影音">
   <div class="wrap" style="text-align:center">
-    <p class="kicker rv" style="justify-content:center"><b>03</b>短影音</p>
+    <p class="kicker rv" style="justify-content:center"><b>02</b>短影音</p>
     <h2 class="sec-title rv">一分鐘，先看<span class="gold">重點</span>。</h2>
-    <p class="sec-sub rv" style="margin:18px auto 30px">物件開箱、法規解說與案例筆記。</p>
-    <nav class="rtabs rv"><a class="on" href="#contact">全部<sup>5</sup></a><a href="#contact">物件開箱<sup>2</sup></a><a href="#contact">法規解說<sup>2</sup></a><a href="#contact">案例筆記<sup>1</sup></a></nav>
+    <p class="sec-sub rv" style="margin:18px auto 30px">三支影片，各對應一篇筆記；點一支開啟文章與影片。</p>
   </div>
   <div class="reel" data-reel data-meta="#reelmeta">
-    <div class="v" data-cat="物件開箱" data-title="桃園挑高廠房開箱"><img src="photo-factory-interior.webp" alt="" loading="lazy"><p class="ttl">挑高廠房<em>桃園</em></p><img class="who" src="milly-cutout.webp" alt="" loading="lazy"><span class="play"></span></div>
-    <div class="v" data-cat="法規解說" data-title="乙種工業區能做什麼？"><img src="photo-land-dusk.webp" alt="" loading="lazy"><p class="ttl">乙種工業區<em>能做什麼</em></p><img class="who" src="milly-cutout.webp" alt="" loading="lazy"><span class="play"></span></div>
-    <div class="v" data-cat="物件開箱" data-title="台中廠辦，一分鐘看完"><img src="photo-office.webp" alt="" loading="lazy"><p class="ttl">台中廠辦<em>一分鐘</em></p><img class="who" src="milly-cutout.webp" alt="" loading="lazy"><span class="play"></span></div>
-    <div class="v" data-cat="案例筆記" data-title="台南租廠，談到的三個條件"><img src="photo-factory-dusk.webp" alt="" loading="lazy"><p class="ttl">台南租廠<em>三個條件</em></p><img class="who" src="milly-cutout.webp" alt="" loading="lazy"><span class="play"></span></div>
-    <div class="v" data-cat="法規解說" data-title="工廠登記，買前先問"><img src="photo-land-dusk.webp" alt="" loading="lazy"><p class="ttl">工廠登記<em>先問清楚</em></p><img class="who" src="milly-cutout.webp" alt="" loading="lazy"><span class="play"></span></div>
+    <a class="v" href="articles/industrial-zoning/#video" data-cat="工業地法規" data-title="工業區、乙種工業區、丁種建築用地，差在哪？哪些行業能進駐" aria-label="工業區、乙種工業區、丁種建築用地，差在哪？哪些行業能進駐"><img src="articles/industrial-zoning/cover.jpg" alt="" width="1080" height="1920" loading="lazy"><span class="play"></span></a>
+    <a class="v" href="articles/factory-checklist/#video" data-cat="廠房選址" data-title="看廠房，先查這五件事：使用執照、建蔽容積、消防、承重、卸貨動線" aria-label="看廠房，先查這五件事：使用執照、建蔽容積、消防、承重、卸貨動線"><img src="articles/factory-checklist/cover.jpg" alt="" width="1080" height="1920" loading="lazy"><span class="play"></span></a>
+    <a class="v" href="articles/taoyuan-taichung-tainan/#video" data-cat="廠房選址" data-title="桃園、台中、台南找廠房，各適合什麼產業？用官方資料看產業聚落" aria-label="桃園、台中、台南找廠房，各適合什麼產業？用官方資料看產業聚落"><img src="articles/taoyuan-taichung-tainan/cover.jpg" alt="" width="1080" height="1920" loading="lazy"><span class="play"></span></a>
+    
   </div>
-  <div class="reel-meta" id="reelmeta"><p class="c"><b>02 / 05</b><span></span></p><h3></h3></div>
+  <div class="reel-meta" id="reelmeta"><p class="c"><b>02 / 03</b><span></span></p><h3></h3></div>
   <div class="reel-nav"><button data-prev aria-label="上一支">←</button><button data-next aria-label="下一支">→</button></div>
   </section>
 
@@ -99,7 +81,7 @@
   <img class="bg" src="photo-factory-dusk.webp" alt="" loading="lazy">
   <div class="wrap">
     <div>
-      <p class="kicker rv"><b>04</b>聯絡</p>
+      <p class="kicker rv"><b>03</b>聯絡</p>
       <h2 class="rv">看完還有問題，<br><span class="gold">直接問我。</span></h2>
       <p class="sec-sub rv">文章沒寫到的狀況，用 LINE 傳地號或物件連結給我，我先幫你看一輪。</p>
       <div class="ctas rv"><a class="btn btn-gold" href="https://line.me/ti/p/~millylin79" target="_blank" rel="noopener">加 LINE 諮詢</a><a class="tlink" href="tel:0902375998">撥打 0902-375-998 <i></i></a></div>
@@ -116,7 +98,7 @@
       <div class="ph"><img src="headshot.jpg" alt="林佳妍" width="96" height="120" loading="lazy"></div>
       <div><p class="role">企業選址顧問</p><p class="nm">林佳妍</p><p class="en">Milly Lin</p></div>
       <div class="acts"><a href="https://line.me/ti/p/~millylin79" target="_blank" rel="noopener">加 LINE 諮詢<small>ID millylin79</small></a><a href="tel:0902375998">撥打電話<small>0902-375-998</small></a></div>
-      <div class="legal-box"><b>經紀業　台慶不動產 竹北嘉豐明樂加盟店</b>明樂不動產有限公司<br>不動產經紀人　謝政雄（112）北市經證字號第01172號<br>店址　新竹縣竹北市東平里嘉豐南路二段218號</div>
+      <div class="legal-box"><b>經紀業　台慶不動產 竹北嘉豐明樂加盟店</b>明樂不動產有限公司<br>不動產經紀人　謝政雄（112）北市經證字號第01172號<br>店址　新竹縣竹北市嘉豐南路二段220號</div>
     </div>
     <div>
       <div class="tiles">
@@ -129,10 +111,11 @@
       </div>
     </div>
   </div>
-  <div class="end"><p>頁面中標示「示意」之照片與封面為 AI 生成之氛圍圖，非實際物件。物件資訊以實際契約與現場為準。</p><p>© 2026 林佳妍｜Milly 米粒</p></div>
+  <div class="end"><p>經紀業揭露：台慶不動產 竹北嘉豐明樂加盟店 明樂不動產有限公司 謝政雄（112）北市經證字號第01172號</p><p>頁面中標示「示意」之照片與封面為 AI 生成之氛圍圖，非實際物件。物件資訊以實際契約與現場為準。</p><p>© 2026 林佳妍｜Milly 米粒</p></div>
 </div></footer>
 <div class="statusbar" aria-hidden="true"><span data-label><b>00</b>首屏</span><span class="ruler"><i></i></span><span>滑動以瀏覽</span></div>
 <nav class="mbar" aria-label="快速聯絡"><a class="g" href="https://line.me/ti/p/~millylin79" target="_blank" rel="noopener">LINE 諮詢<small>millylin79</small></a><a href="tel:0902375998">撥打電話<small>0902-375-998</small></a><a class="d" href="articles.html">選址筆記</a></nav>
 <script src="milly.js"></script>
+<script src="articles.js"></script>
 </body>
 </html>
