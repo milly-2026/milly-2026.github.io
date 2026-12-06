@@ -4,6 +4,7 @@
 .ab-head h2{font-size:clamp(30px,3.65vw,54px);line-height:1.35}
 .essay{font:400 clamp(17px,1.35vw,19.5px)/2.15 var(--serif);letter-spacing:.05em;color:var(--ink);max-width:30em;text-wrap:pretty}
 .dark .essay{color:var(--fg)}
+.essay + .essay{margin-top:1.15em}
 
 /* 裱框小品（門、經幡、浴衣共用） */
 .print{margin:0;width:100%}
@@ -23,8 +24,8 @@
 /* 02 三地：橫式主圖，框寬不超過原生 960 的 1.2 倍（1152px） */
 .trip-head{max-width:38em}
 .trip-head .essay{max-width:34em;margin-top:8px}
-.flags-print{max-width:1152px;margin-top:clamp(48px,6vw,80px)}
-.flags-print img{aspect-ratio:960/638}
+.flags-print{max-width:1111px;margin-top:clamp(20px,2.4vw,32px)}
+.flags-print img{aspect-ratio:896/638}
 /* 僧人照到齊後可恢復的雙圖排法 */
 .trip .pair{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);margin-top:clamp(56px,6vw,96px);align-items:start}
 .trip .pair .a{grid-column:1 / span 7}
@@ -55,7 +56,7 @@
   .talk-grid{grid-template-columns:minmax(0,1fr);gap:48px}
   .yukata-print{max-width:min(480px,100%);justify-self:start;order:-1}
   .talk .pull{max-width:18em}
-  .flags-print{max-width:min(1152px,100%)}
+  .flags-print{max-width:min(1111px,100%)}
   .trip .pair .a,.trip .pair .b{grid-column:1 / -1}
   .trip .pair{gap:40px 0}
   .trip .pair .b{margin-top:0}
