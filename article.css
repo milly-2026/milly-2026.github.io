@@ -77,3 +77,36 @@
 .hero .artmeta .tag{font:500 12.5px var(--sans);color:var(--gold);letter-spacing:.1em}
 @media (prefers-reduced-motion:reduce){.toc li a,.acard{transition:none}}
 .acard[hidden]{display:none}
+
+/* environment-history：表格、編號清單、問答、文末聯絡（既有規則不改） */
+.art-grid,.art-main,.prose{min-width:0}
+.prose .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.6em 0 1.2em;border:1px solid var(--rule);max-width:100%;min-width:0}
+.prose table{width:max-content;min-width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.55}
+.prose thead th{font:500 12.5px/1.5 var(--sans);letter-spacing:.04em;color:var(--gold-ink);background:var(--paper-2);border-bottom:1px solid var(--ink);text-align:left;padding:10px 12px;vertical-align:bottom;white-space:nowrap}
+.prose thead th:nth-child(4){white-space:normal;min-width:12em;max-width:16em;line-height:1.45}
+.prose tbody th,.prose td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.prose tbody th{font-weight:500;white-space:nowrap}
+.prose td{font-family:var(--num);font-size:15px;letter-spacing:.02em}
+.prose ol{list-style:none;padding:0;counter-reset:n}
+.prose ol>li{position:relative;padding-left:28px;counter-increment:n}
+.prose ol>li+li{margin-top:.7em}
+.prose ol>li:before{content:counter(n) ".";position:absolute;left:0;font:400 15px/1.95 var(--num);color:var(--gold-ink)}
+.faq{margin-top:0}
+.faq .qa{padding:18px 0 8px;border-top:1px solid var(--rule)}
+.faq .q{margin:0}
+.faq .a{margin:.45em 0 0}
+.refs li{overflow-wrap:anywhere;word-break:break-word}
+.ending{margin-top:3.2em;padding-top:1.6em;border-top:2px solid var(--ink);scroll-margin-top:92px}
+.ending h2{font-size:clamp(22px,2.2vw,29px);line-height:1.55;margin:0 0 1em}
+.ending p{font-size:17.5px;line-height:1.95;color:var(--ink)}
+.ending p+p{margin-top:1.15em}
+.ending a{text-decoration:underline;text-decoration-color:#7a5f3066;text-underline-offset:3px;overflow-wrap:anywhere}
+.ending a:hover{text-decoration-color:var(--gold-ink)}
+.ending a.id{white-space:nowrap;overflow-wrap:normal}
+.ending .tel{font:400 28px/1.25 var(--num);letter-spacing:.08em;color:var(--ink);text-decoration:none;overflow-wrap:normal}
+.ending .tel:hover{color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px}
+.ending .disclose{margin-top:1.4em;font-size:14.5px;line-height:1.85;color:var(--tx-2)}
+@media (max-width:760px){
+  .ending p{font-size:16.5px}
+  .ending .tel{font-size:24px}
+}
