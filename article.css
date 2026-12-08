@@ -103,10 +103,7 @@
 .ending a{text-decoration:underline;text-decoration-color:#7a5f3066;text-underline-offset:3px;overflow-wrap:anywhere}
 .ending a:hover{text-decoration-color:var(--gold-ink)}
 .ending a.id{white-space:nowrap;overflow-wrap:normal}
-.ending .tel{font:400 28px/1.25 var(--num);letter-spacing:.08em;color:var(--ink);text-decoration:none;overflow-wrap:normal}
-.ending .tel:hover{color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px}
 .ending .disclose{margin-top:1.4em;font-size:14.5px;line-height:1.85;color:var(--tx-2)}
 @media (max-width:760px){
   .ending p{font-size:16.5px}
-  .ending .tel{font-size:24px}
 }
