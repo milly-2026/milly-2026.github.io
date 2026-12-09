@@ -6,6 +6,11 @@
 (()=>{
 const CATS=['選址觀念','法規筆記','區域觀察','產業數據','物件開箱'];
 const SHORTS=[
+ {id:'legal-three-checks',draft:false,cat:'法規筆記',date:'2026.12.09',sec:60,
+  title:'有權狀的廠房，就能合法設廠嗎？',
+  sum:'有權狀不代表就能合法設廠。簽下之前，先把土地使用分區、建築物核准用途和工廠登記三關對過。',
+  points:['01 土地使用分區','02 建築物核准用途','03 工廠登記（消防・環保）'],
+  video:'shorts/03-legal-three-checks/video.mp4',poster:'shorts/03-legal-three-checks/cover.jpg',note:null},
  {id:'spec-sheet',draft:false,cat:'選址觀念',date:'2026.12.09',sec:60,
   title:'看廠之前，先填好這張規格表',
   sum:'找廠房，先別急著看照片。請老闆先填一張只有五個數字的規格表，再開始篩。',
