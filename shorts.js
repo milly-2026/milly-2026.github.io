@@ -6,6 +6,21 @@
 (()=>{
 const CATS=['選址觀念','法規筆記','區域觀察','產業數據','物件開箱'];
 const SHORTS=[
+ {id:'title-deed-check',draft:false,cat:'法規筆記',date:'2026.12.10',sec:60,
+  title:'簽約之前，先看這份謄本',
+  sum:'簽約前先調謄本，依序看標示部、所有權部和他項權利部；土地能做什麼，則以使用分區證明為準。',
+  points:['01 標示部（位置・面積・建物用途）','02 所有權部（所有權人・權利範圍）','03 他項權利部（抵押權・其他權利）'],
+  video:'shorts/06-title-deed-check/video.mp4',poster:'shorts/06-title-deed-check/cover.jpg',note:null},
+ {id:'power-capacity',draft:false,cat:'選址觀念',date:'2026.12.10',sec:60,
+  title:'廠房的電，夠不夠用？',
+  sum:'看廠時別只問有沒有電。先加總設備用電，再對契約容量；要增加用電，得向台電申請，期程也要提早問。',
+  points:['01 設備用電','02 契約容量與受電設備','03 向台電申請增加用電'],
+  video:'shorts/05-power-capacity/video.mp4',poster:'shorts/05-power-capacity/cover.jpg',note:null},
+ {id:'lease-or-buy',draft:false,cat:'選址觀念',date:'2026.12.10',sec:60,
+  title:'租廠還是買廠，怎麼判斷？',
+  sum:'租或買沒有固定答案。先想要用多久、資金要放哪裡，再確認租廠一樣要符合登記條件。',
+  points:['01 使用年限','02 資金配置','03 登記與租約（使用執照・改裝・復原）'],
+  video:'shorts/04-lease-or-buy/video.mp4',poster:'shorts/04-lease-or-buy/cover.jpg',note:null},
  {id:'legal-three-checks',draft:false,cat:'法規筆記',date:'2026.12.09',sec:60,
   title:'有權狀的廠房，就能合法設廠嗎？',
   sum:'有權狀不代表就能合法設廠。簽下之前，先把土地使用分區、建築物核准用途和工廠登記三關對過。',
