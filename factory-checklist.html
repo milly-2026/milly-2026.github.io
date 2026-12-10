@@ -26,6 +26,14 @@ li{margin-bottom:8px}
 .check li::before{content:"☐ ";font-size:18px}
 label{display:block;margin-bottom:12px;font-weight:700}
 label span{display:block;font-weight:400;margin-top:4px;border-bottom:1px solid #bbb;min-height:28px}
+input[type=text]{font:inherit;color:#222;background:#fbfaf7;border:1px solid #c9d4c9;border-radius:6px;padding:4px 8px;margin:2px 0}
+input.inline{width:90px;border:none;border-bottom:1px solid #888;border-radius:0;background:transparent;padding:1px 4px}
+input.inline.wide{width:150px}
+input.field{width:100%;display:block;margin-top:4px}
+.chk{display:flex;gap:8px;align-items:flex-start;list-style:none;margin-left:-22px}
+.chk input[type=checkbox]{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#1f3a2d}
+.btn-dark{background:#1f3a2d;color:#fff}
+#copyMsg{display:none;margin-top:10px;font-weight:700;color:#1f3a2d}
 .note{font-size:14px;color:#555}
 .cta{text-align:center;background:#1f3a2d;color:#fff}
 .cta a{color:#fff;font-weight:700}
@@ -56,17 +64,17 @@ footer{text-align:center;color:#666;font-size:14px;padding:24px 16px 40px}
 <h2>1 先確認時間與需求，臨時找廠最吃虧</h2>
 <p>租約到期前 6 個月就要開始找。等到只剩 1、2 個月，通常只剩下貴的，或不合用的。</p>
 <ul>
-<li>時程：現有租約到期日是 ____ 年 ____ 月，希望 ____ 月前搬完</li>
-<li>原因：這次是擴廠、搬遷、新增產線，還是倉庫不夠？主因先寫清楚</li>
-<li>區域：桃園 / 台中 / 台南，或指定工業區與通勤範圍：____________</li>
-<li>預算：每月租金可接受範圍 ____________ 元，是一次到位還是先小後大？</li>
+<li>時程：現有租約到期日是 <input class="inline" type="text" id="s1-year" aria-label="租約到期年" placeholder="年"> 年 <input class="inline" type="text" id="s1-month" aria-label="租約到期月" placeholder="月"> 月，希望 <input class="inline" type="text" id="s1-move" aria-label="希望搬完月" placeholder="月"> 月前搬完</li>
+<li>原因：這次是擴廠、搬遷、新增產線，還是倉庫不夠？主因先寫清楚 <input class="inline wide" type="text" id="s1-reason" aria-label="找廠原因"></li>
+<li>區域：桃園 / 台中 / 台南，或指定工業區與通勤範圍：<input class="inline wide" type="text" id="s1-area" aria-label="指定工業區與通勤範圍"></li>
+<li>預算：每月租金可接受範圍 <input class="inline" type="text" id="s1-budget" aria-label="每月租金可接受範圍"> 元，是一次到位還是先小後大？</li>
 <li>決策人：誰會一起看廠、誰最後決定？先約好，避免看完又重來</li>
 </ul>
 
 <h3>2 坪數要連機台、貨架和動線一起算</h3>
 <p>坪數夠不夠，不是看數字，是看你的機台放得下、貨架排得開、人員和貨的動線不打結。</p>
 <ul>
-<li>實際可用坪數：需要約 ______ 坪，有沒有扣掉柱子、樓梯和共用空間？</li>
+<li>實際可用坪數：需要約 <input class="inline" type="text" id="s2-ping" aria-label="需要坪數"> 坪，有沒有扣掉柱子、樓梯和共用空間？</li>
 <li>機台與貨架：最大機台尺寸、貨架高度先量好，現場直接對，不要用猜的</li>
 <li>辦公空間：需要辦公室、會議或員工休息區嗎？要不要辦公加生產同一處？</li>
 <li>成長空間：未來 2 到 3 年會再擴嗎？旁邊有沒有其他隔間可以續租？</li>
@@ -75,9 +83,9 @@ footer{text-align:center;color:#666;font-size:14px;padding:24px 16px 40px}
 <h3>3 電力、挑高、天車，是搬進去也改不了的硬條件</h3>
 <p>這三項事後最難補，費用也最高。簽約前沒問清楚，搬進去才發現不能用，損失最大。</p>
 <ul>
-<li>用電：目前需要 ______ 瓩 / 馬力，未來擴充後需要 ______；現場契約容量是多少？能不能增設？</li>
-<li>挑高：最低需要 ______ 米，現場最高與最低處各是多少？貨架和機台最高的點先對過</li>
-<li>天車：需要天車嗎？需要幾噸 ______ 噸，現場有沒有、噸數是多少、能不能正常使用？</li>
+<li>用電：目前需要 <input class="inline" type="text" id="s3-power" aria-label="目前用電需求"> 瓩 / 馬力，未來擴充後需要 <input class="inline" type="text" id="s3-power-future" aria-label="未來擴充用電">；現場契約容量是多少？能不能增設？</li>
+<li>挑高：最低需要 <input class="inline" type="text" id="s3-height" aria-label="最低挑高"> 米，現場最高與最低處各是多少？貨架和機台最高的點先對過</li>
+<li>天車：需要天車嗎？需要幾噸 <input class="inline" type="text" id="s3-crane" aria-label="需要天車噸數"> 噸，現場有沒有、噸數是多少、能不能正常使用？</li>
 <li>地板與承重：重型機台放得下嗎？地板承重與平整度現場確認過了嗎？</li>
 <li>水與空調：用水、排水、冷卻或空調需求，現場條件配合得上嗎？</li>
 </ul>
@@ -86,7 +94,7 @@ footer{text-align:center;color:#666;font-size:14px;padding:24px 16px 40px}
 <h3>4 貨車進不來、停不了，再便宜每天都在浪費時間</h3>
 <p>物流動線是每天都會遇到的事。看廠當天，最好直接想像一台你的貨車從大門開進來到卸貨的完整路線。</p>
 <ul>
-<li>貨車進出：你的貨車車型 ______，大門寬度、迴轉空間、卸貨區夠用嗎？</li>
+<li>貨車進出：你的貨車車型 <input class="inline wide" type="text" id="s4-truck" aria-label="貨車車型">，大門寬度、迴轉空間、卸貨區夠用嗎？</li>
 <li>停車：有沒有有棚停車場？員工停車、貨車暫停各需要幾格？</li>
 <li>安全與管理：有沒有警衛室或門禁？夜間、假日進出怎麼管？</li>
 <li>周邊動線：到交流道、主要道路、客戶與供應商的距離，實際開過了嗎？</li>
@@ -107,30 +115,32 @@ footer{text-align:center;color:#666;font-size:14px;padding:24px 16px 40px}
 <h2>6 現場看廠當天速查，一頁打完勾再決定</h2>
 <p>到現場不要只看感覺。照這 8 項逐項確認，任何一項打不起來，先問清楚再談價格。</p>
 <ul class="check">
-<li>挑高量過了：最高 ______ 米，最低 ______ 米，貨架和機台放得下</li>
-<li>天車看過了：有 / 沒有，______ 噸，現場試過能正常使用</li>
-<li>用電問到數字了：契約容量 ______，能不能增設已確認</li>
-<li>貨車路線走過了：大門、迴轉、卸貨區，我的車型進出沒問題</li>
-<li>停車與警衛看過了：有棚停車 / 警衛室 / 門禁狀況符合需求</li>
-<li>辦公空間看過了：辦公加生產同一處，或另外安排也可以</li>
-<li>登記先問過了：公司登記 / 工廠登記，我的產業可以辦</li>
-<li>總成本算過了：租金 + 管理費 + 水電分攤 + 押金 = 每月約 ______ 元</li>
+<li class="chk"><input type="checkbox" id="c1"><span>挑高量過了：最高 <input class="inline" type="text" id="c1-high" aria-label="現場最高挑高"> 米，最低 <input class="inline" type="text" id="c1-low" aria-label="現場最低挑高"> 米，貨架和機台放得下</span></li>
+<li class="chk"><input type="checkbox" id="c2"><span>天車看過了：有 / 沒有，<input class="inline" type="text" id="c2-ton" aria-label="現場天車噸數"> 噸，現場試過能正常使用</span></li>
+<li class="chk"><input type="checkbox" id="c3"><span>用電問到數字了：契約容量 <input class="inline" type="text" id="c3-capacity" aria-label="現場契約容量">，能不能增設已確認</span></li>
+<li class="chk"><input type="checkbox" id="c4"><span>貨車路線走過了：大門、迴轉、卸貨區，我的車型進出沒問題</span></li>
+<li class="chk"><input type="checkbox" id="c5"><span>停車與警衛看過了：有棚停車 / 警衛室 / 門禁狀況符合需求</span></li>
+<li class="chk"><input type="checkbox" id="c6"><span>辦公空間看過了：辦公加生產同一處，或另外安排也可以</span></li>
+<li class="chk"><input type="checkbox" id="c7"><span>登記先問過了：公司登記 / 工廠登記，我的產業可以辦</span></li>
+<li class="chk"><input type="checkbox" id="c8"><span>總成本算過了：租金 + 管理費 + 水電分攤 + 押金 = 每月約 <input class="inline" type="text" id="c8-cost" aria-label="每月總成本"> 元</span></li>
 </ul>
 </div>
 
 <div class="card">
 <h2>最後一步：填這張需求單，傳 LINE 給我</h2>
-<p>不用寫得很完整，知道多少填多少。我收到先幫你看方向，合適再安排看現場，不合適也會直接跟你說原因。</p>
-<label>產業：<span></span></label>
-<label>需要坪數：<span>約 ______ 坪</span></label>
-<label>用電需求：<span></span></label>
-<label>想找區域：<span></span></label>
-<label>挑高 / 天車：<span></span></label>
-<label>預算範圍：<span></span></label>
-<label>希望何時搬：<span></span></label>
-<label>從哪裡看到我：<span>脆 / IG / 臉書 / 網站 / 朋友介紹</span></label>
-<p class="note">填好拍照傳 LINE 也可以，或直接照上面欄位打字傳過去就好。</p>
-<button class="btn" onclick="window.print()">列印這份檢查表</button>
+<p>不用寫得很完整，知道多少填多少。下面欄位可以直接在網頁上打字。我收到先幫你看方向，合適再安排看現場，不合適也會直接跟你說原因。</p>
+<label>產業：<input class="field" type="text" id="f-industry" placeholder="例如：金屬加工、食品、物流倉儲"></label>
+<label>需要坪數：<input class="field" type="text" id="f-ping" placeholder="約多少坪"></label>
+<label>用電需求：<input class="field" type="text" id="f-power" placeholder="例如：100 瓩"></label>
+<label>想找區域：<input class="field" type="text" id="f-area" placeholder="桃園 / 台中 / 台南，或指定工業區"></label>
+<label>挑高 / 天車：<input class="field" type="text" id="f-height-crane" placeholder="例如：挑高 6 米以上、有天車"></label>
+<label>預算範圍：<input class="field" type="text" id="f-budget" placeholder="每月租金可接受範圍"></label>
+<label>希望何時搬：<input class="field" type="text" id="f-move" placeholder="例如：2026 年 6 月前"></label>
+<label>從哪裡看到我：<input class="field" type="text" id="f-source" placeholder="脆 / IG / 臉書 / 網站 / 朋友介紹"></label>
+<p class="note">填好按下面按鈕複製，貼到 LINE 傳給我就可以；填好拍照傳 LINE 也可以。</p>
+<button class="btn btn-dark" type="button" onclick="copyNeeds()">複製填好的需求，傳 LINE 給我</button>
+<button class="btn" type="button" onclick="window.print()">列印這份檢查表</button>
+<p id="copyMsg">已複製！打開 LINE @726saucv，貼上傳給我就可以了。</p>
 </div>
 
 <div class="card cta">
@@ -144,5 +154,34 @@ footer{text-align:center;color:#666;font-size:14px;padding:24px 16px 40px}
 <footer>
 林林米莉｜廠房・工業地・廠辦 買賣租賃　LINE @726saucv｜私訊「找廠」
 </footer>
+<script>
+function val(id){var el=document.getElementById(id);return el?el.value.trim():'';}
+function copyNeeds(){
+  var lines=[
+    '【找廠需求】',
+    '產業：'+val('f-industry'),
+    '需要坪數：'+val('f-ping'),
+    '用電需求：'+val('f-power'),
+    '想找區域：'+val('f-area'),
+    '挑高 / 天車：'+val('f-height-crane'),
+    '預算範圍：'+val('f-budget'),
+    '希望何時搬：'+val('f-move'),
+    '從哪裡看到我：'+val('f-source')
+  ];
+  var text=lines.join('\n');
+  var msg=document.getElementById('copyMsg');
+  function done(){msg.style.display='block';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(function(){fallbackCopy(text);done();});
+  }else{fallbackCopy(text);done();}
+}
+function fallbackCopy(text){
+  var ta=document.createElement('textarea');
+  ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  document.body.removeChild(ta);
+}
+</script>
 </body>
 </html>
