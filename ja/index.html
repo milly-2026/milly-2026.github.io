@@ -42,6 +42,65 @@
 .check-card p{font-size:14.5px;line-height:1.85;color:var(--tx-2,#4f5a57);margin:18px 0 0}
 .check-card a{color:var(--gold-ink,#7a5f30);font-weight:700}
 @media (max-width:900px){.check-card{position:relative;top:auto}}
+
+/* ===== 日本語お問い合わせフォーム（#contact 内のみ） ===== */
+#contact .wrap{align-items:start;grid-template-columns:1.2fr .8fr;gap:clamp(40px,5vw,72px)}
+#contact .jf{position:relative;margin-top:36px;padding:clamp(22px,3vw,36px);background:#10262bd9;border:1px solid #c9a96159;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#contact .jf:before{content:"";position:absolute;top:-1px;left:-1px;width:5px;height:5px;background:var(--gold)}
+#contact .jf-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid #c9a96133}
+#contact .jf-head b{font:500 17px/1.5 var(--serif);letter-spacing:.14em;color:var(--fg)}
+#contact .jf-head>span{font-size:12.5px;letter-spacing:.08em;color:var(--fg-2)}
+#contact .jf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+#contact .jf-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+#contact .jf-field.full{grid-column:1/-1}
+#contact .jf-field label{display:flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.08em;color:var(--fg)}
+#contact .jf-tag{display:inline-block;padding:1px 7px;font-size:11px;line-height:1.6;letter-spacing:.1em;border:1px solid #c9a96180;color:var(--gold)}
+#contact .jf-tag.opt{border-color:#cdd6d24d;color:var(--fg-2)}
+#contact .jf input[type=text],#contact .jf input[type=email],#contact .jf textarea{width:100%;box-sizing:border-box;min-height:52px;padding:12px 14px;font:400 16px/1.6 var(--sans);color:var(--fg);background:#0b1c20a6;border:1px solid #c9a9614d;border-radius:0;outline:none;transition:border-color .25s var(--e),box-shadow .25s var(--e)}
+#contact .jf textarea{min-height:132px;resize:vertical}
+#contact .jf input::placeholder,#contact .jf textarea::placeholder{color:#cdd6d28c;font-weight:300}
+#contact .jf input:focus,#contact .jf textarea:focus{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+#contact .jf input:-webkit-autofill{-webkit-text-fill-color:var(--fg);-webkit-box-shadow:0 0 0 1000px #0f2428 inset;caret-color:var(--fg)}
+#contact .jf-send{width:100%;margin-top:22px;min-height:56px;letter-spacing:.16em;cursor:pointer;font-family:var(--sans)}
+#contact .jf-send[disabled]{opacity:.7;cursor:progress}
+#contact .jf-fine{margin:14px 0 0;font-size:12.5px;line-height:1.9;color:var(--fg-2)}
+#contact .jf-fine a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+#contact .jf-status{margin:18px 0 0;padding:14px 16px 14px 18px;font-size:14.5px;line-height:1.9;border:1px solid #c9a96180;border-left:3px solid var(--gold);background:#c9a96114;color:var(--fg)}
+#contact .jf-status.err{border-color:#e3c98899;border-left-color:var(--gold-hi)}
+#contact .jf-status[hidden],#contact .jf .hp{display:none!important}
+#contact .side{display:flex;flex-direction:column;align-items:flex-end;gap:18px;padding-top:6px;align-self:stretch}
+#contact .side .qrcard{justify-self:end}
+#contact .side .btn,#contact .jf-mail{width:100%;max-width:320px;box-sizing:border-box}
+#contact .side .btn{letter-spacing:.06em}
+#contact .jf-mail{position:relative;padding:18px 20px 16px;background:#10262bb3;border:1px solid #c9a96159;text-align:left}
+#contact .jf-mail:before{content:"";position:absolute;top:-1px;left:-1px;width:5px;height:5px;background:var(--gold)}
+#contact .jf-mail .lb{display:block;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
+#contact .jf-mail .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#contact .jf-mail .addr{font:400 17px/1.5 var(--num);letter-spacing:.02em;color:var(--fg);overflow-wrap:anywhere}
+#contact .jf-copy{flex:none;min-height:36px;padding:0 14px;font:500 13px/1 var(--sans);letter-spacing:.12em;color:var(--fg);background:transparent;border:1px solid #c9a96199;border-radius:0;cursor:pointer;transition:background-color .25s var(--e),color .25s var(--e)}
+#contact .jf-copy:hover{background:#c9a96126}
+#contact .jf-copy.done{background:var(--gold);border-color:var(--gold);color:#14201e}
+#contact .side .contact-note{margin-top:auto;padding-top:10px;width:100%;max-width:320px}
+#contact .jf-fine .nb{white-space:nowrap}
+/* v2: selects + compact grid */
+#contact .jf-grid{gap:16px 20px}
+#contact .jf select{width:100%;box-sizing:border-box;min-height:52px;padding:12px 44px 12px 14px;font:400 16px/1.6 var(--sans);color:var(--fg);background-color:#0b1c20a6;border:1px solid #c9a9614d;border-radius:0;outline:none;cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23c9a961' stroke-width='1.4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px 8px;transition:border-color .25s var(--e),box-shadow .25s var(--e);text-overflow:ellipsis}
+#contact .jf select:focus{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+#contact .jf select option{background-color:#0f1d27;color:#f7f3ea}
+#contact .jf select:required:invalid{color:#cdd6d2b3}
+#contact .jf select,#contact .jf input,#contact .jf textarea{color-scheme:dark}
+#contact .jf textarea{min-height:104px}
+@media (max-width:900px){
+  #contact .wrap{grid-template-columns:1fr;gap:44px}
+  #contact .side{align-items:stretch}
+  #contact .side .qrcard{justify-self:stretch}
+}
+@media (max-width:600px){
+  #contact .jf-grid{grid-template-columns:1fr;gap:16px}
+  #contact .jf{margin-top:28px;padding:20px 16px 22px}
+  #contact .side .btn,#contact .jf-mail,#contact .side .contact-note{max-width:none}
+  #contact .jf-send{letter-spacing:.1em}
+}
 </style></head>
 <body>
 <div class="progress" aria-hidden="true"><i></i></div>
@@ -264,14 +323,81 @@
 <section class="scene photo cta" id="contact" data-ch="06 お問い合わせ">
   <img class="bg" src="../photo-land-dusk.webp" alt="" loading="lazy">
   <div class="wrap">
-    <div>
+    <div class="jf-col">
       <p class="kicker rv"><b>06</b>CONTACT</p>
       <h2 class="rv">お問い合わせ</h2>
       <p class="sec-sub rv">台湾での工場・工業用地のご相談は、日本語でお気軽にお問い合わせください。</p>
-      <div class="ctas rv"><a class="btn btn-gold btn-mail" href="mailto:millylin.site@gmail.com">メール：millylin.site@gmail.com</a><a class="btn" href="https://line.me/R/ti/p/@726saucv" target="_blank" rel="noopener">LINE公式アカウント：@726saucv</a></div>
-      <p class="contact-note rv">LINEでのご連絡もお受けしております。<br>内容を確認のうえ、林佳妍（Milly）が日本語でご返信いたします。</p>
+      <form class="jf rv" id="ja-inquiry" novalidate>
+        <p class="jf-head"><b>メールでのお問い合わせ</b><span><span class="jf-tag">必須</span> は入力必須の項目です</span></p>
+        <div class="jf-grid">
+          <div class="jf-field">
+            <label for="jf-type">ご相談の種類<span class="jf-tag">必須</span></label>
+            <select id="jf-type" name="inquiry_type" required>
+              <option value="" selected>選択してください</option>
+              <option value="工場・倉庫の賃貸">工場・倉庫の賃貸</option>
+              <option value="工場・工業用地の購入">工場・工業用地の購入</option>
+              <option value="物件の売却・賃貸募集">物件の売却・賃貸募集</option>
+              <option value="立地選定・法規などの事前相談">立地選定・法規などの事前相談</option>
+            </select>
+          </div>
+          <div class="jf-field">
+            <label for="jf-area">ご希望エリア<span class="jf-tag opt">任意</span></label>
+            <select id="jf-area" name="area">
+              <option value="未定・相談したい">未定・相談したい</option>
+              <option value="桃園エリア">桃園エリア</option>
+              <option value="台中エリア">台中エリア</option>
+              <option value="台南エリア">台南エリア</option>
+              <option value="その他エリア">その他エリア</option>
+            </select>
+          </div>
+          <div class="jf-field">
+            <label for="jf-size">ご希望の規模（面積）<span class="jf-tag opt">任意</span></label>
+            <select id="jf-size" name="size">
+              <option value="未定・相談したい">未定・相談したい</option>
+              <option value="300坪未満">300坪未満</option>
+              <option value="300〜500坪">300〜500坪</option>
+              <option value="500〜1,000坪">500〜1,000坪</option>
+              <option value="1,000坪以上">1,000坪以上</option>
+            </select>
+          </div>
+          <div class="jf-field">
+            <label for="jf-timeline">ご希望時期<span class="jf-tag opt">任意</span></label>
+            <select id="jf-timeline" name="timeline">
+              <option value="情報収集段階">情報収集段階</option>
+              <option value="3ヶ月以内">3ヶ月以内</option>
+              <option value="半年以内">半年以内</option>
+              <option value="1年以内">1年以内</option>
+            </select>
+          </div>
+          <div class="jf-field">
+            <label for="jf-name">お名前<span class="jf-tag">必須</span></label>
+            <input type="text" id="jf-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="jf-field">
+            <label for="jf-company">貴社名<span class="jf-tag opt">任意</span></label>
+            <input type="text" id="jf-company" name="company" autocomplete="organization">
+          </div>
+          <div class="jf-field full">
+            <label for="jf-email">メールアドレス<span class="jf-tag">必須</span></label>
+            <input type="email" id="jf-email" name="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="jf-field full">
+            <label for="jf-message">ご相談内容・ご要望<span class="jf-tag opt">任意</span></label>
+            <textarea id="jf-message" name="message" rows="3" placeholder="例：業種・用途、必要な電力容量、天井高、ご予算など"></textarea>
+          </div>
+        </div>
+        <input type="text" class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-gold jf-send">お問い合わせを送信する</button>
+        <p class="jf-fine">送信内容は林佳妍（Milly）へ直接届きます。<a href="#privacy"><span class="nb">個人情報の取扱いについて</span></a></p>
+        <p class="jf-status" id="jf-status" role="status" aria-live="polite" hidden></p>
+      </form>
     </div>
-    <div class="qrcard rv"><p class="t">LINE公式アカウント</p><p class="h">林佳妍｜Milly 米粒</p><img src="../line-qr.png" alt="林佳妍 LINE公式アカウントのQRコード" width="164" height="164" loading="lazy"><p class="acct">@726saucv</p></div>
+    <div class="side rv">
+      <div class="qrcard"><p class="t">LINE公式アカウント</p><p class="h">林佳妍｜Milly 米粒</p><img src="../line-qr.png" alt="林佳妍 LINE公式アカウントのQRコード" width="164" height="164" loading="lazy"><p class="acct">@726saucv</p></div>
+      <a class="btn" href="https://line.me/R/ti/p/@726saucv" target="_blank" rel="noopener">LINE公式アカウント：@726saucv</a>
+      <div class="jf-mail"><span class="lb">メール</span><div class="row"><span class="addr" id="jf-addr">millylin.site@gmail.com</span><button type="button" class="jf-copy" id="jf-copy" aria-label="メールアドレスをコピー">コピー</button></div></div>
+      <p class="contact-note">LINEでのご連絡もお受けしております。<br>内容を確認のうえ、林佳妍（Milly）が日本語でご返信いたします。</p>
+    </div>
   </div>
 </section>
 <section class="scene privacy on-paper" id="privacy" data-ch="07 個人情報">
@@ -307,6 +433,72 @@
 </div></footer>
 <div class="statusbar" aria-hidden="true"><span data-label><b>00</b>トップ</span><span class="ruler"><i></i></span><span>スクロール</span></div>
 <nav class="mbar" aria-label="クイック連絡"><a class="g" href="https://line.me/R/ti/p/@726saucv" target="_blank" rel="noopener">LINEでのお問い合わせ<small>@726saucv</small></a><a class="d" href="../index.html" lang="zh-Hant" hreflang="zh-Hant">中文（繁體）</a></nav>
+<script>
+(function(){
+  var form=document.getElementById('ja-inquiry');
+  if(form){
+    var btn=form.querySelector('.jf-send'), status=document.getElementById('jf-status'), label=btn.textContent;
+    var show=function(cls,msg){status.className='jf-status '+cls;status.textContent=msg;status.hidden=false;};
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var msgs={'jf-type':'ご相談の種類をご選択ください。','jf-name':'お名前をご入力ください。','jf-email':'メールアドレスをご入力ください。'};
+      Array.prototype.forEach.call(form.elements,function(el){if(el.setCustomValidity)el.setCustomValidity('');});
+      if(!form.checkValidity()){
+        Array.prototype.forEach.call(form.elements,function(el){
+          if(!el.validity||el.validity.valid)return;
+          if(el.validity.typeMismatch&&el.id==='jf-email')el.setCustomValidity('メールアドレスの形式をご確認ください。');
+          else if(msgs[el.id])el.setCustomValidity(msgs[el.id]);
+        });
+        form.reportValidity();return;
+      }
+      btn.disabled=true;btn.textContent='送信中…';status.hidden=true;
+      var v=function(n){var el=form.elements[n];return el?String(el.value||'').trim():'';};
+      var payload={
+        'ご相談の種類':v('inquiry_type'),
+        'ご希望エリア':v('area'),
+        'ご希望の規模':v('size'),
+        'ご希望時期':v('timeline'),
+        'お名前':v('name'),
+        '貴社名':v('company'),
+        'メールアドレス':v('email'),
+        'ご相談内容':v('message'),
+        _replyto:v('email'),
+        _subject:'【日本語サイト】お問い合わせ',
+        _template:'table',
+        _captcha:'false',
+        _honey:v('_honey')
+      };
+      fetch('https://formsubmit.co/ajax/millylin.site@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+      .then(function(res){return res.json().catch(function(){return {};}).then(function(d){return {ok:res.ok,d:d};});})
+      .then(function(r){
+        if(r.ok && String(r.d.success)!=='false'){
+          show('ok','お問い合わせありがとうございます。内容を確認のうえ、林佳妍（Milly）より日本語でご返信いたします。');
+          form.reset();
+        }else{
+          show('err','送信に失敗しました。お手数ですが millylin.site@gmail.com まで直接ご連絡いただくか、LINE公式アカウントよりお問い合わせください。');
+        }
+      })
+      .catch(function(){
+        show('err','送信に失敗しました。お手数ですが millylin.site@gmail.com まで直接ご連絡いただくか、LINE公式アカウントよりお問い合わせください。');
+      })
+      .then(function(){btn.disabled=false;btn.textContent=label;});
+    });
+  }
+  var cp=document.getElementById('jf-copy');
+  if(cp){
+    var timer;
+    var done=function(){cp.textContent='コピーしました';cp.classList.add('done');clearTimeout(timer);timer=setTimeout(function(){cp.textContent='コピー';cp.classList.remove('done');},2200);};
+    var fallback=function(){
+      var ta=document.createElement('textarea');ta.value='millylin.site@gmail.com';ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+      try{if(document.execCommand('copy'))done();}catch(err){}
+      document.body.removeChild(ta);
+    };
+    cp.addEventListener('click',function(){
+      if(navigator.clipboard&&navigator.clipboard.writeText&&window.isSecureContext){navigator.clipboard.writeText('millylin.site@gmail.com').then(done,fallback);}else{fallback();}
+    });
+  }
+})();
+</script>
 <script src="../milly.js"></script>
 </body>
 </html>
