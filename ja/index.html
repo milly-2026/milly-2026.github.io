@@ -70,16 +70,8 @@
 #contact .jf-status[hidden],#contact .jf .hp{display:none!important}
 #contact .side{display:flex;flex-direction:column;align-items:flex-end;gap:18px;padding-top:6px;align-self:stretch}
 #contact .side .qrcard{justify-self:end}
-#contact .side .btn,#contact .jf-mail{width:100%;max-width:320px;box-sizing:border-box}
+#contact .side .btn{width:100%;max-width:320px;box-sizing:border-box}
 #contact .side .btn{letter-spacing:.06em}
-#contact .jf-mail{position:relative;padding:18px 20px 16px;background:#10262bb3;border:1px solid #c9a96159;text-align:left}
-#contact .jf-mail:before{content:"";position:absolute;top:-1px;left:-1px;width:5px;height:5px;background:var(--gold)}
-#contact .jf-mail .lb{display:block;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
-#contact .jf-mail .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-#contact .jf-mail .addr{font:400 17px/1.5 var(--num);letter-spacing:.02em;color:var(--fg);overflow-wrap:anywhere}
-#contact .jf-copy{flex:none;min-height:36px;padding:0 14px;font:500 13px/1 var(--sans);letter-spacing:.12em;color:var(--fg);background:transparent;border:1px solid #c9a96199;border-radius:0;cursor:pointer;transition:background-color .25s var(--e),color .25s var(--e)}
-#contact .jf-copy:hover{background:#c9a96126}
-#contact .jf-copy.done{background:var(--gold);border-color:var(--gold);color:#14201e}
 #contact .side .contact-note{margin-top:auto;padding-top:10px;width:100%;max-width:320px}
 #contact .jf-fine .nb{white-space:nowrap}
 /* v2: selects + compact grid */
@@ -98,7 +90,7 @@
 @media (max-width:600px){
   #contact .jf-grid{grid-template-columns:1fr;gap:16px}
   #contact .jf{margin-top:28px;padding:20px 16px 22px}
-  #contact .side .btn,#contact .jf-mail,#contact .side .contact-note{max-width:none}
+  #contact .side .btn,#contact .side .contact-note{max-width:none}
   #contact .jf-send{letter-spacing:.1em}
 }
 </style></head>
@@ -395,7 +387,6 @@
     <div class="side rv">
       <div class="qrcard"><p class="t">LINE公式アカウント</p><p class="h">林佳妍｜Milly 米粒</p><img src="../line-qr.png" alt="林佳妍 LINE公式アカウントのQRコード" width="164" height="164" loading="lazy"><p class="acct">@726saucv</p></div>
       <a class="btn" href="https://line.me/R/ti/p/@726saucv" target="_blank" rel="noopener">LINE公式アカウント：@726saucv</a>
-      <div class="jf-mail"><span class="lb">メール</span><div class="row"><span class="addr" id="jf-addr">millylin.site@gmail.com</span><button type="button" class="jf-copy" id="jf-copy" aria-label="メールアドレスをコピー">コピー</button></div></div>
       <p class="contact-note">LINEでのご連絡もお受けしております。<br>内容を確認のうえ、林佳妍（Milly）が日本語でご返信いたします。</p>
     </div>
   </div>
@@ -468,33 +459,20 @@
         _captcha:'false',
         _honey:v('_honey')
       };
-      fetch('https://formsubmit.co/ajax/millylin.site@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+      fetch('https://formsubmit.co/ajax/millylin79@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
       .then(function(res){return res.json().catch(function(){return {};}).then(function(d){return {ok:res.ok,d:d};});})
       .then(function(r){
         if(r.ok && String(r.d.success)!=='false'){
           show('ok','お問い合わせありがとうございます。内容を確認のうえ、林佳妍（Milly）より日本語でご返信いたします。');
           form.reset();
         }else{
-          show('err','送信に失敗しました。お手数ですが millylin.site@gmail.com まで直接ご連絡いただくか、LINE公式アカウントよりお問い合わせください。');
+          show('err','送信に失敗しました。お手数ですが、LINE公式アカウントよりお問い合わせください。');
         }
       })
       .catch(function(){
-        show('err','送信に失敗しました。お手数ですが millylin.site@gmail.com まで直接ご連絡いただくか、LINE公式アカウントよりお問い合わせください。');
+        show('err','送信に失敗しました。お手数ですが、LINE公式アカウントよりお問い合わせください。');
       })
       .then(function(){btn.disabled=false;btn.textContent=label;});
-    });
-  }
-  var cp=document.getElementById('jf-copy');
-  if(cp){
-    var timer;
-    var done=function(){cp.textContent='コピーしました';cp.classList.add('done');clearTimeout(timer);timer=setTimeout(function(){cp.textContent='コピー';cp.classList.remove('done');},2200);};
-    var fallback=function(){
-      var ta=document.createElement('textarea');ta.value='millylin.site@gmail.com';ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
-      try{if(document.execCommand('copy'))done();}catch(err){}
-      document.body.removeChild(ta);
-    };
-    cp.addEventListener('click',function(){
-      if(navigator.clipboard&&navigator.clipboard.writeText&&window.isSecureContext){navigator.clipboard.writeText('millylin.site@gmail.com').then(done,fallback);}else{fallback();}
     });
   }
 })();
